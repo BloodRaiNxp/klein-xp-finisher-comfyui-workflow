@@ -1,4 +1,4 @@
-# 🖤 Klein_xp Finisher | FLUX.2 Klein 9B
+# 🖤 FLUX.2 Klein 9B Workflow: Finisher (LoRA, Inpaint, Upscale)
 
 Finishes pictures you already have, including ones made with other models or tools. Load a finished picture, optionally fix faces and hands with inpaint, then optionally upscale it 2x with a tiled detail pass and seam fix. Both steps are optional. If you bypass Inpaint, the upscale uses the original picture.
 
