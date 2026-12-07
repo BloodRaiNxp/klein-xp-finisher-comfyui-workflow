@@ -13,7 +13,7 @@ Closer look at the READ ME note:
 🔗 𝗔𝗹𝘀𝗼 𝗮𝘃𝗮𝗶𝗹𝗮𝗯𝗹𝗲
 
 - Simple beginner workflow (core nodes only): [FLUX.2 Klein 9B workflow](https://github.com/BloodRaiNxp/flux2-klein-comfyui-workflow) ([Civitai](https://civitai.com/models/3072136))
-- 𝗞𝗹𝗲𝗶𝗻_𝘅𝗽 𝗔𝗱𝘃𝗮𝗻𝗰𝗲𝗱 — text to image, reference edit, hires fix, inpaint, and a 2x detail upscale in one graph, with a switch panel. [klein-xp-advanced-comfyui-workflow](https://github.com/BloodRaiNxp/klein-xp-advanced-comfyui-workflow) (Civitai page forthcoming)
+- 𝗞𝗹𝗲𝗶𝗻_𝘅𝗽 𝗔𝗱𝘃𝗮𝗻𝗰𝗲𝗱 — text to image, reference edit, hires fix, inpaint, and a 2x detail upscale in one graph, with a switch panel. [klein-xp-advanced-comfyui-workflow](https://github.com/BloodRaiNxp/klein-xp-advanced-comfyui-workflow) ([Civitai](https://civitai.com/models/3076663))
 
 ## 📦 What's inside
 
